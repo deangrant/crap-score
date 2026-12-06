@@ -40,7 +40,7 @@ jobs:
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0
         if: steps.pkgs.outputs.count != '0'
 
-      - uses: taiki-e/install-action@3a3daafd3b7f23b8f65d9f5ba2db203fb59b79e2
+      - uses: taiki-e/install-action@ab49d3c64680143e184118bed66a46419fc15519
         if: steps.pkgs.outputs.count != '0'
         with:
           tool: cargo-llvm-cov@0.8.7
